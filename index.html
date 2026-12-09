@@ -62,6 +62,7 @@
           <fieldset class="fieldset">
             <label class="label text-sm text-black font-bold">Username</label>
             <input
+              id="user"
               type="text"
               class="input border-primary"
               placeholder="Enter Username"
@@ -69,12 +70,15 @@
             <p class="text-primary font-bold">Default : admin</p>
             <label class="label text-sm text-black font-bold">Password</label>
             <input
+              id="password"
               type="password"
               class="input border-primary"
               placeholder="Enter Password"
             />
             <p class="text-primary font-bold">Default : admin123</p>
-            <button class="btn btn-primary mt-4">Sign In</button>
+            <button id="btn-singin" class="btn btn-primary mt-4">
+              Sign In
+            </button>
             <div class="divider">
               <span>OR</span>
             </div>
@@ -90,5 +94,8 @@
         </div>
       </div>
     </main>
+
+    <!-- script file link -->
+    <script src="index.js"></script>
   </body>
 </html>
